@@ -6,7 +6,7 @@ type: "spotlight"
 thumbnail: "microphysiologicalsystems.jpg"
 alt: "microphysiological systems."
 description: "Microphysiological systems (MPS) are experimental platforms that utilise human or animal cells grown in three-dimensions in specific microenvironments that aim to mimic the structure and function of tissues and organs in the laboratory. We are developing models of infection using MPS to help reduce our reliance on animal models."
-excerpt: "Microphysiological systems (MPS) are experimental platforms that utilise human or animal cells grown in three-dimensions in specific microenvironments that aim to mimic the structure and function..."
+excerpt: "Microphysiological systems (MPS) are experimental platforms that utilise human or animal cells grown in three-dimensions in specific microenvironments that aim to mimic the structure and function."
 buttonText: "Learn more on Microphysiological Systems"
 ---
 
